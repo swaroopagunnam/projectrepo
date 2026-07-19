@@ -1,4 +1,4 @@
-def add(a,b):
+def add_numbers(a,b):
     return a+b;
 
-print(add(2,6))
+print(add_numbers(2,6))
