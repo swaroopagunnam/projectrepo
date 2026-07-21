@@ -1,1 +1,5 @@
+<<<<<<< HEAD
 Line modified by feature branch
+=======
+﻿Line modified by feature branch
+>>>>>>> conflict-feature
